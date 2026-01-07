@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /b \"C:\\\\Users\\\\FX516PC-HN558W\\\\Documents\\\\Antigravity_test\\\\Front_Playbooks\\\\sisgecen-ng\\\\src\")"
+    ]
+  }
+}
